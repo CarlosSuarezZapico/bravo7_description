@@ -7,8 +7,16 @@
 
     <link name="world"/>
 
+    <!-- MOUNT 1
     <joint name="base_static_joint" type="fixed">
         <origin rpy="0 0 0" xyz="0 0 0"/>
+        <parent link="world"/>
+        <child link="link1"/>
+    </joint>
+    -->
+    <!-- MOUNT 2-->
+    <joint name="base_static_joint" type="fixed">
+        <origin rpy="0 -1.5708  0" xyz="0 0 0"/>
         <parent link="world"/>
         <child link="link1"/>
     </joint>
