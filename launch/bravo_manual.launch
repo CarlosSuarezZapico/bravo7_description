@@ -1,6 +1,6 @@
 <launch>
   <!-- Path to your URDF/Xacro -->
-  <arg name="model" default="$(find bravo7_description)/urdf/bravo7_nogripper_dynamics.urdf"/>
+  <arg name="model" default="$(find bravo7_description)/urdf/bravo7.urdf.xacro"/>
   <!-- Optional RViz config (with a RobotModel display) -->
   <arg name="rvizconfig" default="$(find bravo7_description)/rviz/bravo7_description_conf.rviz"/>
   <!-- Show the GUI joint slider app -->

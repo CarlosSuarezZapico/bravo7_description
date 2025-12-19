@@ -1,0 +1,34 @@
+<launch>
+  <!-- Path to your URDF/Xacro -->
+  <arg name="model" default="$(find bravo7_description)/urdf/bravo7_amir.urdf"/>
+  <!-- Optional RViz config (with a RobotModel display) -->
+  <arg name="rvizconfig" default="$(find bravo7_description)/rviz/bravo7_description_conf.rviz"/>
+  <!-- Show the GUI joint slider app -->
+  <arg name="use_gui" default="true"/>
+
+  <!-- Load robot to parameter server -->
+  <!-- Using xacro here also works with plain .urdf files if they contain no macros -->
+  <param name="robot_description" command="$(find xacro)/xacro $(arg model)"/>
+
+  <!-- Joint state publisher GUI (sliders) -->
+  <node if="$(arg use_gui)"
+        pkg="joint_state_publisher_gui"
+        type="joint_state_publisher_gui"
+        name="joint_state_publisher_gui"
+        output="screen"/>
+
+  <!-- Robot state publisher to produce TF from joint states -->
+  <node pkg="robot_state_publisher"
+        type="robot_state_publisher"
+        name="robot_state_publisher"
+        output="screen">
+    <param name="publish_frequency" type="double" value="50.0"/>
+  </node>
+
+  <!-- RViz -->
+  <node pkg="rviz"
+        type="rviz"
+        name="rviz"
+        args="-d $(arg rvizconfig)"
+        output="screen"/>
+</launch>

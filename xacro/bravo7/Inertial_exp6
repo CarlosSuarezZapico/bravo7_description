@@ -1,0 +1,66 @@
+<xacro:property name="joint1_mass" value="1.620010881159"/>
+    <xacro:property name="joint1_com_x" value="-0.061157097483"/>
+    <xacro:property name="joint1_com_y" value="0.004010724835"/>
+    <xacro:property name="joint1_com_z" value="0.059197339375"/>
+    <xacro:property name="joint1_ixx" value="0.004678615152"/>
+    <xacro:property name="joint1_ixy" value="0.001063688578"/>
+    <xacro:property name="joint1_ixz" value="0.000016928284"/>
+    <xacro:property name="joint1_iyy" value="0.001244130615"/>
+    <xacro:property name="joint1_iyz" value="-0.001189132213"/>
+    <xacro:property name="joint1_izz" value="0.004535186622"/>
+
+    <xacro:property name="joint2_mass" value="2.120272805232"/>
+    <xacro:property name="joint2_com_x" value="-0.027515273373"/>
+    <xacro:property name="joint2_com_y" value="-0.001804514267"/>
+    <xacro:property name="joint2_com_z" value="-0.190761213915"/>
+    <xacro:property name="joint2_ixx" value="0.019746311839"/>
+    <xacro:property name="joint2_ixy" value="-0.001470807869"/>
+    <xacro:property name="joint2_ixz" value="0.004316654510"/>
+    <xacro:property name="joint2_iyy" value="0.017731211472"/>
+    <xacro:property name="joint2_iyz" value="0.006206213986"/>
+    <xacro:property name="joint2_izz" value="0.004312280801"/>
+
+    <xacro:property name="joint3_mass" value="1.332649588730"/>
+    <xacro:property name="joint3_com_x" value="0.075065093955"/>
+    <xacro:property name="joint3_com_y" value="-0.010739282522"/>
+    <xacro:property name="joint3_com_z" value="-0.067076939069"/>
+    <xacro:property name="joint3_ixx" value="0.000000000000"/>
+    <xacro:property name="joint3_ixy" value="-0.000000000000"/>
+    <xacro:property name="joint3_ixz" value="0.000000000000"/>
+    <xacro:property name="joint3_iyy" value="0.000000000000"/>
+    <xacro:property name="joint3_iyz" value="-0.000000000000"/>
+    <xacro:property name="joint3_izz" value="0.000000000000"/>
+
+    <xacro:property name="joint4_mass" value="1.331449865019"/>
+    <xacro:property name="joint4_com_x" value="0.063630538620"/>
+    <xacro:property name="joint4_com_y" value="0.046703956383"/>
+    <xacro:property name="joint4_com_z" value="0.029739538796"/>
+    <xacro:property name="joint4_ixx" value="0.000000000192"/>
+    <xacro:property name="joint4_ixy" value="-0.000000000002"/>
+    <xacro:property name="joint4_ixz" value="-0.000000000021"/>
+    <xacro:property name="joint4_iyy" value="0.000000000192"/>
+    <xacro:property name="joint4_iyz" value="-0.000000000021"/>
+    <xacro:property name="joint4_izz" value="0.000000000005"/>
+
+    <xacro:property name="joint5_mass" value="0.970908132483"/>
+    <xacro:property name="joint5_com_x" value="-0.032140971880"/>
+    <xacro:property name="joint5_com_y" value="-0.000435555143"/>
+    <xacro:property name="joint5_com_z" value="-0.123963944846"/>
+    <xacro:property name="joint5_ixx" value="0.030581628500"/>
+    <xacro:property name="joint5_ixy" value="0.015851032788"/>
+    <xacro:property name="joint5_ixz" value="0.017660984570"/>
+    <xacro:property name="joint5_iyy" value="0.035352855770"/>
+    <xacro:property name="joint5_iyz" value="-0.015201867826"/>
+    <xacro:property name="joint5_izz" value="0.032059094988"/>
+
+    <xacro:property name="joint6_mass" value="1.092880677268"/>
+    <xacro:property name="joint6_com_x" value="0.013932142207"/>
+    <xacro:property name="joint6_com_y" value="0.220151911084"/>
+    <xacro:property name="joint6_com_z" value="0.179226042227"/>
+    <xacro:property name="joint6_ixx" value="0.008482019858"/>
+    <xacro:property name="joint6_ixy" value="-0.019229538336"/>
+    <xacro:property name="joint6_ixz" value="0.007215093019"/>
+    <xacro:property name="joint6_iyy" value="0.050779327560"/>
+    <xacro:property name="joint6_iyz" value="0.002789779137"/>
+    <xacro:property name="joint6_izz" value="0.057167847759"/>
+
